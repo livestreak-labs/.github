@@ -143,7 +143,3 @@ Integration with the **Animoca Minds** AI agent platform:
 
 ---
 
-## Contact
-
-- **Project Lead:** Ani Godson (anigodson20@gmail.com)
-- **Observer Mind:** observer@hellominds.ai
