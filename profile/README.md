@@ -114,19 +114,6 @@ Integration with the **Animoca Minds** AI agent platform:
 
 ---
 
-## Hackathon Submission
-
-**Animoca Minds Hackathon — June 2026**
-
-| Deliverable | Status |
-|-------------|--------|
-| Channel-native onboarding (10 pts) | ✅ Complete |
-| Build transparency (10 pts) | ⏳ In Progress |
-| Bazaar publish (12 pts) | ⏳ Pending |
-| Reproducibility test (13 pts) | ⏳ Pending |
-| Demo & submission (5 pts) | ⏳ Pending |
-
----
 
 ## Quick Links
 
